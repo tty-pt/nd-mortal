@@ -1,2 +1,2 @@
 PROJECT_NAME           = "nd-mortal"
-@INCLUDE = ../mk/Doxyfile
+@INCLUDE = ../libstele/mk/Doxyfile
